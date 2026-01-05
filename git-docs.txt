@@ -1,2 +1,0 @@
-git is a version control software , where it keeps histort and checkpoints of our code
-It is used most in day to day life by developers , at a time more than 1 developers without disturbing the main code 
